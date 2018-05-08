@@ -18,7 +18,7 @@ To install, you should be able to do one of the following:
     ```
 
 # Option 2 - download directly from GitHub: #
-Use devtools to download the repo.
+1. Use devtools to download the repo.
     ```
     library(devtools)
     install_github(repo = "psychmeta/psychmeta")
