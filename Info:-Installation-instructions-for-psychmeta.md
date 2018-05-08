@@ -10,12 +10,11 @@ To install, you should be able to do one of the following:
 
 1. Create a package project for psychmeta and execute the following to build and install the package:  
     ```
-    library(psychmeta)
-    library(psychmeta)
     devtools::document("psychmeta")
     system("R CMD build psychmeta")
     system("R CMD check --as-cran psychmeta_X.X.X.tar.gz") # where "X.X.X" represents the current version number
     install.packages("psychmeta_X.X.X.tar.gz", repos = NULL, type="source")
+    library(psychmeta)
     ```
 
 # Option 2 - download directly from GitHub: #
