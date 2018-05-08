@@ -24,6 +24,5 @@ Use devtools to download the repo.
     install_github(repo = "psychmeta/psychmeta")
     ```
 
-# Fire up the package and let's get to work #
-    library(psychmeta)
+# Fire up the package and let's get to work! #
     library(psychmeta)
